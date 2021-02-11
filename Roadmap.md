@@ -1,5 +1,3 @@
-# Learnful Scribe Roadmap
-
 In no particular order at the moment:
 
 * Edit mode: enable/disable edit mode.
